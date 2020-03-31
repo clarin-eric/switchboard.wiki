@@ -1,0 +1,1 @@
+For documentation, see the [switchboard-doc](https://github.com/clarin-eric/switchboard-doc) repository
