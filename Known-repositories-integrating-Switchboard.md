@@ -10,15 +10,15 @@
 
   No example, needs login
 
-4. PARTHENOS VRE/D4Science: https://services.d4science.org/group/d4science-services-gateway/workspace
+4. PARTHENOS VRE/D4Science: https://parthenos.d4science.org/group/parthenos-gateway/workspace
 
-5. Parthenos Discovery: http://parthenos.acdh.oeaw.ac.at
+  No example, needs login
 
-6. TextGrid: https://textgrid.de/
+5. TextGrid: https://textgrid.de/
 
   Example: https://textgridrep.org/browse/vqmz_0
 
-7. DARIAH-DE Repository: https://de.dariah.eu/repository
+6. DARIAH-DE Repository: https://de.dariah.eu/repository
 
   Example: https://trep.de.dariah.eu/1.0/dhcrud/21.T11991/0000-0011-B8C6-E/index
 
@@ -28,7 +28,7 @@
 - B2SHARE: https://b2share.eudat.eu/
 - B2FIND: http://b2find.eudat.eu/
 - HumaNum: Isidore: https://isidore.science/
-- DARIAH-DE generic search: https://de.dariah.eu/generische-suche
+- Parthenos Discovery: http://parthenos.acdh.oeaw.ac.at
 - Ariadne: http://portal.ariadne-infrastructure.eu/
 - Arachne DAI: https://arachne.dainst.org/
 - ARCHE (OEAW-ACDH Austria): https://arche.acdh.oeaw.ac.at/browser/
