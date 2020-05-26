@@ -1,6 +1,6 @@
 1. VLO: https://vlo.clarin.eu
 
-  Example: https://vlo.clarin.eu/record/http_58__47__47_hdl.handle.net_47_11022_47_0000-0007-C9C5-8?1&count=644192&docId=http_58__47__47_hdl.handle.net_47_11022_47_0000-0007-C9C5-8&index=0&tab=resources
+  Example: https://vlo.clarin.eu/record/http_58__47__47_hdl.handle.net_47_11022_47_0000-0007-C9C5-8
 
 2. VCR: https://collections.clarin.eu
 
